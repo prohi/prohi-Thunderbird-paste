@@ -1,0 +1,32 @@
+{
+  "manifest_version": 2,
+  "name": "Paste Cleaner",
+  "version": "1.0.0",
+  "description": "Egy gombnyomással eltávolítja a beillesztett szövegből a háttérszínt és a betűszínt (pl. VS Code chat sötét háttere).",
+  "author": "Prohászka Csaba",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "paste-cleaner@prohi.local",
+      "strict_min_version": "115.0"
+    }
+  },
+  "permissions": ["compose"],
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "compose_action": {
+    "default_title": "Háttér- és betűszín törlése (Alt+Shift+K)",
+    "default_icon": "icon.svg"
+  },
+  "commands": {
+    "_execute_compose_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+K"
+      },
+      "description": "Háttér- és betűszín törlése"
+    }
+  },
+  "icons": {
+    "48": "icon.svg"
+  }
+}
